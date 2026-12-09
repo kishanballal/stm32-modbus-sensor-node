@@ -8,7 +8,7 @@ non-volatile fault log, readable over Modbus.
 Board: **Nucleo-G474RE proposed** (the original pick was the F401RE). This is the main open
 decision, see section 0 of the plan.
 
-This repo is one device built by two projects. The power fault black box design notes and hardware files live in
+This repo is one device built by two projects, developed separately and merged at the end (see section 11 of the plan). The power fault black box design notes and hardware files live in
 [stm_fault_detector](https://github.com/kishanballal/stm_fault_detector).
 
 **Read [docs/SYSTEM_PLAN.md](docs/SYSTEM_PLAN.md) before building anything.** It holds the shared
